@@ -1,0 +1,41 @@
+body{
+    background: #e4e4df;
+    font-size: 15px;
+}
+h1{
+    color: rgb(43, 43, 56);
+    text-align: center;
+    size:30px
+}
+p{
+    border-radius: 10px;
+    
+    text-align: center;
+    
+}
+.form-container{
+ width:500px;
+ margin: auto;
+ background-color:white;
+ border-radius: 10px;
+ text-align: center;
+ padding: 50px;
+}
+.form-container label{
+  width:100px;
+  display:inline-block;
+  
+}
+.form-container input[type=text],
+.form-container input[type=password],
+.form-container input[type=date]{
+width: 200px;
+background-color: #ececa3;
+border: none;
+border-radius: 10px;
+
+padding: 5px;
+}
+#b1{
+    border-radius: 10px;
+}

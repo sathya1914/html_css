@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css sample</title>
+    <style>
+        p{
+           color: rgb(47, 59, 10); 
+        }
+        
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>REGISTER</h1>
+   <p style="background-color: rgb(227, 224, 219);">please login by providing your details</p> 
+   <form  class="form-container" >
+   <label>NAME :</label><input type="text" placeholder="please enter your name"><br><br>
+   <label>PASSWORD :</label><input type="password"><br> <br>
+   <label>JOIN DATE :</label><input type="date"><br><br>
+   
+   <br>
+   <br><label for="group">Select your group :</label>
+   <select id="group" value="group">
+    <option value="" selected hidden>grp name</option>
+    <option value="cse">CSE</option>
+    <option value="csm">CSM</option>
+    <option value="csd">CSD</option>
+
+   </select>
+   <br><br><button id="b1">submit</button>
+  </form>
+</body>
+</html>
